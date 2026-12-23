@@ -1,0 +1,5 @@
+# En plus, pour relancer preparer_donnees.py sur son ordinateur
+-r requirements.txt
+scipy==1.18.1
+scikit-learn==1.10.0
+pyarrow==26.0.1

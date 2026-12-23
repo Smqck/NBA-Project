@@ -2,3 +2,13 @@
 .ipynb_checkpoints/
 .DS_Store
 CSV/propre/
+
+# Données lourdes ou téléchargées : à recréer avec les scripts (voir appli/README.md)
+donnees/propre/
+donnees/recent/
+
+# Réglages personnels et fichiers temporaires
+__pycache__/
+.claude/
+.vscode/
+.Rhistory
