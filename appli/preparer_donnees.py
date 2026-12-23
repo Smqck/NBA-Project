@@ -406,6 +406,7 @@ def main():
     ecrire(der[["PLAYER_ID", "GAME_ID", "DATE", "MATCHUP", "WL", "MIN", "PTS", "REB", "AST", "STL", "BLK", "PLUS_MINUS"]]
            .sort_values(["PLAYER_ID", "DATE"]), "matchs_joueurs.csv")
 
+    bilans["nb_matchs"], bilans["nb_saisons"] = len(matchs), int(matchs["SEASON"].nunique())
     bilans["mise_a_jour"] = str(matchs["DATE"].max().date())
     (SORTIE / "bilans.json").write_text(json.dumps(bilans, indent=2, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(bilans, indent=1, ensure_ascii=False))

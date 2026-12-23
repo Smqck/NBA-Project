@@ -7,7 +7,7 @@ textColor = "#f1efea"
 borderColor = "#2c303a"
 baseRadius = "6px"
 font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap"
-headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap"
+headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap"
 
 [browser]
 gatherUsageStats = false

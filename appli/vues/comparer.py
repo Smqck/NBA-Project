@@ -26,7 +26,7 @@ g, d = st.columns(2, gap="large")
 with g:
     st.subheader("Style de jeu")
     r = rangs()
-    afficher(radar([(x["PLAYER_NAME"], r.loc[x["PLAYER_ID"]].tolist()) for x in choix], list(AXES.values())))
+    afficher(radar([(x["PLAYER_NAME"], r.loc[x["PLAYER_ID"]].tolist()) for x in choix], list(AXES.values())), fige=True)
     st.caption("Rang parmi les joueurs ayant joué au moins 200 minutes : 90 veut dire « mieux que 90 % d'entre eux ».")
 with d:
     st.subheader("Cette saison")

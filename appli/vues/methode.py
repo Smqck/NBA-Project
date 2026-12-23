@@ -31,6 +31,11 @@ st.dataframe(pd.DataFrame({"Profil": ce["NOM"], "Joueurs": ce["GROUPE"].map(eff)
 st.markdown(f"La silhouette vaut {nombre(g['silhouette'], 2)}, ce qui est faible : les styles changent progressivement d'un joueur à l'autre, "
             "sans frontière nette. Les groupes sont un résumé pratique, pas des catégories naturelles.")
 
+st.header("Trouver les joueurs qui se ressemblent")
+st.markdown("On mesure la **distance euclidienne** entre deux joueurs sur les mêmes 11 statistiques centrées-réduites que pour les groupes. "
+            "La note de ressemblance sur 100 est la part des paires de joueurs NBA qui sont plus éloignées que ces deux-là. "
+            "Elle compare la façon de jouer, pas le niveau.")
+
 st.header("Estimer la valeur d'un joueur")
 st.markdown(f"Une **régression linéaire** relie le salaire, en pourcentage du plafond salarial, aux statistiques par match. Elle a appris sur "
             f"{s['appris_sur']} saisons de joueurs entre 2016-17 et 2022-23. Sur 2023-24, elle explique {pct(s['r2_test'])} des différences de salaire (R²). "
